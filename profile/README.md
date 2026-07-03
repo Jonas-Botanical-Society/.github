@@ -13,7 +13,10 @@ Clone the main biodiversity
 ```
 git clone --recurse-submodules https://github.com/Jonas-Botanical-Society/biodiversity.git
 ```
-
+If you already have the repo cloned, but need to sync everything up with the remotes.
+```
+submodule update --init --recursive
+```
 To tell git to automatically handle the submodules, change the repo centric git config by running this command in the main project folder.
 ```
 git config submodule.recurse true
