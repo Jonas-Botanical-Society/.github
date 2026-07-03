@@ -7,9 +7,20 @@ We're a group of Vintage Story modders dedicated to bringing more plants and fol
 A collection of plant centric additions meant to bring more plants to the base game, and act as a launchpad to other spinoff mods.
 
 ### Getting started
-To quickly clone the whole biodiversity mod, run the following command to clone everything at once. It currently runs on VScode on linux, and other platforms will be tested and supported soon. We're working to migrate to our new submodule driven system as the moment, and are still actively working. So things are likely broken.
+To quickly clone the whole biodiversity mod, Follow the steps below.
+
+Clone the main biodiversity 
 ```
 git clone --recurse-submodules https://github.com/Jonas-Botanical-Society/biodiversity.git
+```
+
+To tell git to automatically handle the submodules, change the repo centric git config by running this command in the main project folder.
+```
+git config submodule.recurse true
+```
+Or enable recurive submodules across your whole computer.
+```
+git config --global submodule.recurse true
 ```
 
 
